@@ -1,0 +1,14 @@
+{
+    "roc_auc_per_class": {
+        "Away Win": 0.71793378854655,
+        "Draw": 0.5687144164942203,
+        "Home Win": 0.7124388798245571
+    },
+    "macro_roc_auc": 0.6663623616217758,
+    "average_precision_per_class": {
+        "Away Win": 0.5436636223235324,
+        "Draw": 0.28990103337525513,
+        "Home Win": 0.6635357910900752
+    },
+    "macro_average_precision": 0.49903348226295424
+}

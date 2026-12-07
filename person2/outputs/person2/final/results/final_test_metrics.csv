@@ -1,0 +1,8 @@
+model,method,metric,value
+catboost,mean,accuracy,0.5133418043202033
+catboost,mean,precision_macro,0.44988940067702804
+catboost,mean,recall_macro,0.446004393441606
+catboost,mean,f1_macro,0.40965525283326326
+catboost,mean,f1_weighted,0.45710315108076927
+catboost,mean,roc_auc_ovr_macro,0.6548251078695543
+catboost,mean,average_precision_macro,0.48886622989929956

@@ -1,0 +1,35 @@
+# Local inputs / derived row-level data
+**/data/raw/**
+**/data/interim/**
+**/data/processed/**
+**/data/train_test_split/*.csv
+**/data/train_test_split/*.parquet
+**/data/**/*.parquet
+*.parquet
+
+# Environments, secrets, caches, build and logs
+.venv/
+.venv-*/
+**/.venv/
+**/.venv-*/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.kaggle/
+**/cache/
+**/resource_log.jsonl
+*.log
+.DS_Store
+Thumbs.db
+graphify-out/
+
+# Row-level predictions and trained binary artifacts
+**/*predictions*.csv
+**/*probabilities*.csv
+**/fold_membership.csv
+*.joblib
+*.pkl
+*.pt
+**/model_artifacts/**

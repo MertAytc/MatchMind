@@ -1,0 +1,6 @@
+{
+  "model": "catboost",
+  "method": "mean",
+  "selection_metric": "mean temporal CV macro-F1",
+  "cv_mean_macro_f1": 0.41780951793296417
+}

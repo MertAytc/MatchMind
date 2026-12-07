@@ -1,0 +1,22 @@
+check,passed,detail
+train:knn:same row order and ids,True,50365 vs 50365 rows
+train:knn:same targets,True,target value equality
+train:knn:same columns/order,True,column list/order equality
+train:iterative:same row order and ids,True,50365 vs 50365 rows
+train:iterative:same targets,True,target value equality
+train:iterative:same columns/order,True,column list/order equality
+test:knn:same row order and ids,True,12592 vs 12592 rows
+test:knn:same targets,True,target value equality
+test:knn:same columns/order,True,column list/order equality
+test:iterative:same row order and ids,True,12592 vs 12592 rows
+test:iterative:same targets,True,target value equality
+test:iterative:same columns/order,True,column list/order equality
+train/test match_id disjoint,True,intersection=0
+train chronological,True,2018-07-05 12:45:00+00:00 .. 2024-12-15 20:00:00+00:00
+test chronological,True,2024-12-15 20:00:00+00:00 .. 2026-06-11 00:00:00+00:00
+perceptron:mean:five temporal CV folds,True,"[np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]"
+perceptron:knn:five temporal CV folds,True,"[np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]"
+perceptron:iterative:five temporal CV folds,True,"[np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]"
+catboost:mean:five temporal CV folds,True,"[np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]"
+catboost:knn:five temporal CV folds,True,"[np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]"
+catboost:iterative:five temporal CV folds,True,"[np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]"

@@ -1,0 +1,33 @@
+{
+    "model": "TabNet",
+    "validation_protocol": "Five-fold expanding chronological CV",
+    "early_stopping_metric": "logloss",
+    "parameters": {
+        "n_d": 8,
+        "n_a": 8,
+        "n_steps": 5,
+        "gamma": 1.3,
+        "lambda_sparse": 0.0001,
+        "cat_emb_dim": 1,
+        "learning_rate": 0.02,
+        "max_epochs": 100,
+        "patience": 15,
+        "batch_size": 1024,
+        "virtual_batch_size": 128,
+        "seed": 42
+    },
+    "metrics_mean": {
+        "accuracy": 0.5233156215913886,
+        "macro_precision": 0.3440159474984361,
+        "macro_recall": 0.45061406199974635,
+        "macro_f1": 0.38719573052865186,
+        "weighted_f1": 0.4420836356352016
+    },
+    "metrics_std": {
+        "accuracy": 0.011152808196763843,
+        "macro_precision": 0.008603310788298851,
+        "macro_recall": 0.009601313935474115,
+        "macro_f1": 0.00852840335155811,
+        "weighted_f1": 0.011316977332953847
+    }
+}

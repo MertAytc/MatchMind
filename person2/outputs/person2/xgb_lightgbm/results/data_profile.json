@@ -1,0 +1,20 @@
+{
+  "train_rows": 50365,
+  "test_rows": 12592,
+  "feature_count": 36,
+  "numeric_features": 25,
+  "categorical_features": 11,
+  "train_missing_rate": 0.050094863055252216,
+  "test_missing_rate": 0.0496214527742482,
+  "target_counts": {
+    "Home Win": 22090,
+    "Away Win": 15500,
+    "Draw": 12775
+  },
+  "classes": [
+    "Away Win",
+    "Draw",
+    "Home Win"
+  ],
+  "imputation": "Mean numeric + most-frequent categorical, fit separately inside each fold"
+}

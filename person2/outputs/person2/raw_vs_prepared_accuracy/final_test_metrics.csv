@@ -1,0 +1,3 @@
+condition,test_rows,accuracy,macro_f1
+raw_no_statistical_imputation,12592,0.5108005082592122,0.40601231198450666
+mean_imputation,12592,0.5133418043202033,0.40965525283326326

@@ -1,0 +1,3 @@
+split,rows,columns,feature_columns,numeric_features,categorical_features,missing_feature_cells,mask_true_cells,duplicate_rows,duplicate_match_id,target_counts
+train,50365,43,36,25,11,90829,90829,0,0,"{""Home Win"": 22090, ""Away Win"": 15500, ""Draw"": 12775}"
+test,12592,43,36,25,11,22494,22494,0,0,"{""Home Win"": 5501, ""Away Win"": 3923, ""Draw"": 3168}"

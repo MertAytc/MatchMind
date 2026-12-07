@@ -1,0 +1,15 @@
+model,imputation,metric,value
+xgboost,mean,accuracy,0.4954733163913596
+xgboost,mean,precision_macro,0.4384458754896712
+xgboost,mean,recall_macro,0.43817054129150285
+xgboost,mean,f1_macro,0.4211667402898149
+xgboost,mean,f1_weighted,0.4611759495372841
+xgboost,mean,roc_auc_ovr_macro,0.6384676470747124
+xgboost,mean,average_precision_macro,0.4724735275974175
+lightgbm,mean,accuracy,0.49134371029224905
+lightgbm,mean,precision_macro,0.4329310190909282
+lightgbm,mean,recall_macro,0.4348332261443937
+lightgbm,mean,f1_macro,0.41775636008831296
+lightgbm,mean,f1_weighted,0.4577125593609703
+lightgbm,mean,roc_auc_ovr_macro,0.633559272771012
+lightgbm,mean,average_precision_macro,0.46842507927438026

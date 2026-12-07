@@ -1,0 +1,12 @@
+# Unpinned package families inferred from available Person 1 scripts.
+# Original environment lockfile was not supplied.
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy
+matplotlib
+seaborn
+missingno
+imbalanced-learn
+sdv

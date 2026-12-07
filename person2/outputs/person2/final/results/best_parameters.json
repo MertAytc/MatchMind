@@ -1,0 +1,32 @@
+{
+  "mean": {
+    "params": {
+      "iterations": 500,
+      "depth": 7,
+      "learning_rate": 0.11490318638916737,
+      "l2_leaf_reg": 1.451246567181217,
+      "random_strength": 0.8937228069374672
+    },
+    "cv_macro_f1": 0.41780951793296417
+  },
+  "knn": {
+    "params": {
+      "iterations": 400,
+      "depth": 6,
+      "learning_rate": 0.11391939708293936,
+      "l2_leaf_reg": 1.4757503278287363,
+      "random_strength": 0.6410543149376048
+    },
+    "cv_macro_f1": 0.4128197202813837
+  },
+  "iterative": {
+    "params": {
+      "iterations": 400,
+      "depth": 7,
+      "learning_rate": 0.08806923671190448,
+      "l2_leaf_reg": 1.658821317919279,
+      "random_strength": 0.3664754176988491
+    },
+    "cv_macro_f1": 0.41218429750816643
+  }
+}
