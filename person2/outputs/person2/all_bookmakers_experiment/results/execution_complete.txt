@@ -1,0 +1,1 @@
+Completed: common Bet365 temporal CV, sequential Optuna for XGBoost, eta0 grid for Perceptron, and one final Bet365 test evaluation per condition/model.

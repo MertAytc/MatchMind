@@ -1,0 +1,5 @@
+provider,original_train_rows,rows_before_common_bet365_boundary,excluded_at_or_after_boundary,common_boundary_exclusive
+bet365,50365,50364,1,2024-12-15 20:00:00+00:00
+pinnacle,50080,50035,45,2024-12-15 20:00:00+00:00
+sbobet,49830,49789,41,2024-12-15 20:00:00+00:00
+singbet,50220,50200,20,2024-12-15 20:00:00+00:00

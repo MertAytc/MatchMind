@@ -1,0 +1,26 @@
+{
+  "bet365_only": {
+    "eta0": 0.0031622776601683794,
+    "xgboost": {
+      "n_estimators": 450,
+      "max_depth": 7,
+      "learning_rate": 0.12384500834722835,
+      "min_child_weight": 7.140251539358404,
+      "subsample": 0.678863427334573,
+      "colsample_bytree": 0.7461542879574791,
+      "reg_lambda": 0.36173683574837345
+    }
+  },
+  "all_bookmakers_train": {
+    "eta0": 1.0,
+    "xgboost": {
+      "n_estimators": 450,
+      "max_depth": 8,
+      "learning_rate": 0.18894840515050718,
+      "min_child_weight": 7.1688723223751465,
+      "subsample": 0.677531560171231,
+      "colsample_bytree": 0.7158560528187786,
+      "reg_lambda": 0.3386342397776432
+    }
+  }
+}

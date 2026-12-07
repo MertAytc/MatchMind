@@ -7,6 +7,9 @@
 - `outputs/person2/xgb_lightgbm/`: supplementary Kaggle XGBoost/LightGBM experiment and aggregate outputs.
 - `outputs/person2/raw_vs_prepared_accuracy/`: raw-feature vs mean-imputation sensitivity comparison.
 - `outputs/person2/synthetic_comparison/`: supplemental aggregate real-vs-synthetic diagnostics script.
+- `outputs/person2/all_bookmakers_experiment/`: exploratory Perceptron/XGBoost comparison using all available bookmaker inputs; data archives and row-level predictions are not included.
+- `code/additional_audits/`: integrity and bookmaker-comparison scripts.
+- `code/legacy_pre_final/`: original Step 7 drafts retained for traceability; not the source of final reported scores.
 
 The main runner expects this folder's local data at `data/train_test_split/` (the Bet365 train/test Parquet files and masks). Data is not included. Start from `outputs/person2/final/src/run_experiments.py` only after reviewing its README and installing the pinned dependencies. The original source scripts on the Desktop were not changed.
 

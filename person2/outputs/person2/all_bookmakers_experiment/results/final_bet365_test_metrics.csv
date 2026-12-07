@@ -1,0 +1,17 @@
+condition,model,metric,value
+bet365_only,perceptron,accuracy,0.42225222363405335
+bet365_only,perceptron,macro_f1,0.34487305456318684
+bet365_only,perceptron,macro_precision,0.4092643227048532
+bet365_only,perceptron,macro_recall,0.4052900989349131
+bet365_only,xgboost,accuracy,0.4935673443456163
+bet365_only,xgboost,macro_f1,0.4177898200074545
+bet365_only,xgboost,macro_precision,0.4351014817513124
+bet365_only,xgboost,macro_recall,0.43554705199111304
+all_bookmakers_train,perceptron,accuracy,0.4355146124523507
+all_bookmakers_train,perceptron,macro_f1,0.3720184469467626
+all_bookmakers_train,perceptron,macro_precision,0.40364616477837395
+all_bookmakers_train,perceptron,macro_recall,0.38449772332496596
+all_bookmakers_train,xgboost,accuracy,0.502779542566709
+all_bookmakers_train,xgboost,macro_f1,0.42063446802586163
+all_bookmakers_train,xgboost,macro_precision,0.44098743718725636
+all_bookmakers_train,xgboost,macro_recall,0.4424369214456305
