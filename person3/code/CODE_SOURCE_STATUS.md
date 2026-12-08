@@ -1,7 +1,9 @@
-# Person 3 training-source status
+# Person 3 code-source status
 
-The supplied `MatchMind_Person3_Final_Delivery.zip` was inspected. It contains TabNet checkpoints, prediction outputs, metrics, aggregate tables, and diagnostic figures, but no `.py` training script or `.ipynb` source notebook.
+The user has supplied `MatchMind_TabNet_Git_Code.zip`. Its two Python scripts and dependency list are now included under `person3/code/`.
 
-A separate older `student3.py` is available in a different workspace, but it uses a 20,616-match dataset and does not match the 62,957-match final-delivery results. It was deliberately excluded so the repository does not claim that mismatched code produced these outputs.
+The archive describes the scripts as an **organized reconstruction** of the TabNet workflow, based on recorded code logic, configuration, and results. It explicitly says this is not a byte-for-byte export of the original Kaggle notebook. The original notebook is therefore still absent.
 
-To complete Person 3's original-code archive, add the matching TabNet training/plotting notebook or Python source used to create the supplied 50,365-train / 12,592-test artifacts. Until then, the `results/` directory is an output archive, not a reproducible training package.
+The aggregate results under `person3/results/` were supplied in a separate delivery ZIP. This update did not rerun the model or verify that this reconstruction reproduces those results. Input parquet files are not included, so execution and result reproduction remain unverified.
+
+The older `student3.py` for a 20,616-match dataset remains excluded because it does not match the current 62,957-row split.

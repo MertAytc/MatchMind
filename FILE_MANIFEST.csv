@@ -1,7 +1,6 @@
 path,bytes
-.gitignore,607
+.gitignore,631
 docs/assignment_requirements_summary.md,1320
-FILE_MANIFEST.csv,9622
 person1/code/step1_data_inspection.py,707
 person1/code/step2_time_analysis.py,4165
 person1/code/step3_feature_engineering.py,6331
@@ -142,8 +141,13 @@ person2/outputs/person2/xgb_lightgbm/results/xgboost_test_confusion.csv,87
 person2/outputs/person2/xgb_lightgbm/xgb_lightgbm_kaggle.py,18265
 person2/README.md,2098
 person2/requirements-person2.txt,152
-person3/code/CODE_SOURCE_STATUS.md,820
-person3/README.md,619
+person3/code/CODE_SOURCE_STATUS.md,863
+person3/code/requirements-person3.txt,75
+person3/code/SOURCE_NOTE.txt,238
+person3/code/SOURCE_README.md,2248
+person3/code/src/synthetic_analysis.py,1118
+person3/code/src/tabnet_pipeline.py,6498
+person3/README.md,4006
 person3/results/final_test/tabnet_test_confusion_matrix.png,131786
 person3/results/final_test/tabnet_test_metrics.json,2026
 person3/results/final_validation/draw_fold_diagnostics.csv,610
@@ -171,4 +175,4 @@ person3/results/synthetic_data_analysis/ctgan_correlation_difference.png,183677
 person3/results/synthetic_data_analysis/ctgan_feature_distributions.png,181841
 person3/results/synthetic_data_analysis/smotenc_correlation_difference.png,183720
 person3/results/synthetic_data_analysis/smotenc_feature_distributions.png,187684
-README.md,2795
+README.md,2904

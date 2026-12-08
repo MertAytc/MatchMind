@@ -33,3 +33,4 @@ graphify-out/
 *.pkl
 *.pt
 **/model_artifacts/**
+**/tabnet_final_model*
