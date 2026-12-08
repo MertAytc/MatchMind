@@ -4,6 +4,7 @@
 
 - `code/src/tabnet_pipeline.py`: supplied command-line utilities for missingness summaries, one fixed-parameter final holdout fit, Draw diagnostics, and fold-score comparison.
 - `code/src/synthetic_analysis.py`: real-versus-synthetic numeric distributions and correlation-difference plots.
+- `code/src/build_verified_combined_curves.py`: verified one-vs-rest ROC and Precision–Recall comparison from saved final-test scores.
 - `code/requirements-person3.txt`: Python package list supplied with the code.
 - `results/`: aggregate CV and final-test metrics, tables, and figures from `MatchMind_Person3_Final_Delivery.zip`.
 
@@ -40,6 +41,23 @@ python person3/code/src/synthetic_analysis.py --real person3/data/bet365_train.p
 `final-test` trains the fixed-parameter model and evaluates the holdout; it is a real model run and may take time. It was **not run while organizing this repository**. Do not use the final test set to tune parameters. The supplied script's final-test command reports metrics and writes row-level predictions locally; predictions are git-ignored.
 
 The supplied code does **not** contain a 5-fold TabNet training loop. Its `compare` command only summarizes an existing fold-metrics CSV. It also does not generate the archived attention-mask, feature-importance, or ROC/PR figures. Those files remain available as supplied aggregate results, but this code package alone cannot reproduce them.
+
+## Verified combined ROC / PR figure
+
+`results/model_comparison/combined_roc_pr_verified.png` compares CatBoost, XGBoost, LightGBM, and TabNet using saved class scores on the same 12,592-match final holdout. The accompanying CSV contains class-wise ROC-AUC and average precision. The plotting script checks row counts, CatBoost/XGBoost/LightGBM `match_id` order, target order, score ranges, and probability sums. The TabNet file has no `match_id`; its target sequence was checked against the shared holdout.
+
+Perceptron is omitted from these curves because its archived final output contains hard class labels only. ROC and PR curves need continuous scores. The old “LightGBM without odds/balanced” variants are also omitted because corresponding final-test score files were not present in the supplied packages. The dashed ROC diagonal is the chance reference; dotted PR lines show each test class prevalence.
+
+To rebuild the figure, provide the external local score files and run:
+
+```bash
+python person3/code/src/build_verified_combined_curves.py \
+  --catboost-predictions PATH_TO/person2/final/results/final_test_predictions.csv \
+  --xgb-lightgbm-predictions PATH_TO/person2/kaggle_xgb_lightgbm/results/xgb_lightgbm_results/final_test_predictions.csv \
+  --tabnet-zip PATH_TO/MatchMind_Person3_Final_Delivery.zip \
+  --out-png person3/results/model_comparison/combined_roc_pr_verified.png \
+  --metrics-csv person3/results/model_comparison/combined_roc_pr_verified_metrics.csv
+```
 
 ## Recorded settings and results
 

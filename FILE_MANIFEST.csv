@@ -145,9 +145,10 @@ person3/code/CODE_SOURCE_STATUS.md,863
 person3/code/requirements-person3.txt,75
 person3/code/SOURCE_NOTE.txt,238
 person3/code/SOURCE_README.md,2248
+person3/code/src/build_verified_combined_curves.py,10701
 person3/code/src/synthetic_analysis.py,1118
 person3/code/src/tabnet_pipeline.py,6498
-person3/README.md,4006
+person3/README.md,5635
 person3/results/final_test/tabnet_test_confusion_matrix.png,131786
 person3/results/final_test/tabnet_test_metrics.json,2026
 person3/results/final_validation/draw_fold_diagnostics.csv,610
@@ -169,10 +170,12 @@ person3/results/five_fold_models/tabnet_top10_features.csv,322
 person3/results/missingness/missingness_heatmap_dendrogram.png,471693
 person3/results/missingness/missingness_summary.csv,1376
 person3/results/model_comparison/all_models_fold_macro_f1.csv,954
+person3/results/model_comparison/combined_roc_pr_verified.png,616285
+person3/results/model_comparison/combined_roc_pr_verified_metrics.csv,942
 person3/results/model_comparison/model_macro_f1_by_fold.csv,645
 person3/results/model_comparison/model_macro_f1_summary.csv,580
 person3/results/synthetic_data_analysis/ctgan_correlation_difference.png,183677
 person3/results/synthetic_data_analysis/ctgan_feature_distributions.png,181841
 person3/results/synthetic_data_analysis/smotenc_correlation_difference.png,183720
 person3/results/synthetic_data_analysis/smotenc_feature_distributions.png,187684
-README.md,2904
+README.md,2914

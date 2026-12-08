@@ -15,7 +15,7 @@ This repository organizes the available project code and aggregate results by te
 |---|---|---|
 | `person1/` | Data quality, feature preparation, imputation, synthetic data | Available preparation scripts, synthetic-data code, and supplied aggregate diagnostics |
 | `person2/` | Perceptron, CatBoost/GBDT, Optuna, chronological CV | Final leakage-aware pipelines, tuning scripts, reports, aggregate metrics, and plots |
-| `person3/` | TabNet and comparative diagnostics | Supplied aggregate results plus the later-supplied TabNet workflow reconstruction and requirements |
+| `person3/` | TabNet and comparative diagnostics | Supplied aggregate results, TabNet workflow reconstruction, and verified four-model final-test ROC/PR figure |
 
 ## Person 3 source note
 
